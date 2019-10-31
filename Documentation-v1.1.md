@@ -3,6 +3,17 @@
 # Setup the Raspberry Pi (3/4)
 ## Install the Operating System
 ## Enable the TRNG Hotbits
+For unknown reasons the Raspian OS has not enabled by default the TRNG. You can easily enable it with two commands:
+
+    sudo apt-get install netpbm
+    sudo apt-get install rng-tools
+
+For testing if that works just type:
+
+    sudo cat /dev/hwrng  | rngtest -c 1000
+
+You should see a line with "rngtest: FIPS 140-2 failures: 0". A failure is a pattern in the random generator, which could be exploit by an hacker when using the randomness for cryptology. Natural or true randomness does not show exploitable patterns, therefore "failures: 0" should show up.
+
 ## Chronjob for rebooting at midnight
 Because a Raspberry Pi is not a very stable server machine, you need to reboot at least every 24 hours. This assures that no memory leaks or other problems with the ARM-architecture prevents the functioning of the AetherOnePi server.
 
