@@ -4,10 +4,6 @@
 ## Install the Operating System
 ## Enable the TRNG Hotbits
 ## Chronjob for rebooting at midnight
-# Install the AetherOnePi software
-## Download the latest release
-[Releases](https://github.com/isuretpolos/AetherOnePi/releases)
-## Reboot at midnight
 Because a Raspberry Pi is not a very stable server machine, you need to reboot at least every 24 hours. This assures that no memory leaks or other problems with the ARM-architecture prevents the functioning of the AetherOnePi server.
 
 Add a new entry to the crontab with:
@@ -19,6 +15,10 @@ Then add this line:
     0 0 * * * /sbin/reboot
 
 Exit with ESC then :wq
+
+# Install the AetherOnePi software
+## Download the latest release
+[Releases](https://github.com/isuretpolos/AetherOnePi/releases)
 
 ## Restart the AetherOnePi automatically
 Edit the /etc/rc.local by adding a command to call the start.sh script.
