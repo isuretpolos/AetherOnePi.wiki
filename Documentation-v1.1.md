@@ -29,7 +29,8 @@ Exit with ESC then :wq
 
 # Install the AetherOnePi software
 ## Download the latest release
-[Releases](https://github.com/isuretpolos/AetherOnePi/releases)
+- [Releases](https://github.com/isuretpolos/AetherOnePi/releases)
+- [Beta Builds](https://github.com/isuretpolos/AetherOnePi/actions) ... click on a build, the "artifact" can be donwloaded from the upper right corner if the build was a success
 
 ## Restart the AetherOnePi automatically
 Edit the /etc/rc.local by adding a command to call the start.sh script.
