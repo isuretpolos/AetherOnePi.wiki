@@ -32,6 +32,21 @@ Exit with ESC then :wq
 - [Releases](https://github.com/isuretpolos/AetherOnePi/releases)
 - [Beta Builds](https://github.com/isuretpolos/AetherOnePi/actions) ... click on a build, the "artifact" can be donwloaded from the upper right corner if the build was a success
 
+## start.sh
+Create a start.sh script for automatically (re)starting the aetherOne server:
+
+    vim start.sh
+
+Insert this content:
+
+    sudo killall java
+    rm nohup.out
+    nohup sudo /home/pi/java/jdk1.8.0_144/bin/java -jar -Xmx1024m AetherOnePi-1.1.0.jar &
+
+Then give it also some executable rights:
+
+    chmod 766 start.sh
+
 ## Restart the AetherOnePi automatically
 Edit the /etc/rc.local by adding a command to call the start.sh script.
 
