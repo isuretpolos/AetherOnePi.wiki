@@ -47,6 +47,14 @@ Then give it also some executable rights:
 
     chmod 766 start.sh
 
+In order to run the script, just type:
+
+    ./start.sh
+
+The application now should run in the background thanks to the nohup and the "&" at the end of the line. For checking how it is doing read the nohup.out file:
+
+    sudo less nohup.out
+
 ## Restart the AetherOnePi automatically
 Edit the /etc/rc.local by adding a command to call the start.sh script.
 
