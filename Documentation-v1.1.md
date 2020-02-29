@@ -2,6 +2,10 @@
 
 # Setup the Raspberry Pi (3/4)
 ## Install the Operating System
+## Install JDK 8
+AetherOnePi runs still on [Java 1.8](https://www.linuxbabe.com/desktop-linux/install-oracle-java-8-debian-jessie-raspbian-jessie-via-ppa), not 11 or higher, because most of its basic code is based on Processing 3.x. When we will switch to Processing 4.x one day, or maybe divide the components of the project into gui / server, then we also will switch towards Java 11+.
+
+
 ## Enable the TRNG Hotbits
 For unknown reasons the Raspian OS has not enabled by default the TRNG. You can easily enable it with two commands:
 
