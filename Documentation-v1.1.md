@@ -35,7 +35,7 @@ Exit with ESC then :wq
 
 # Install the AetherOnePi software
 ## Download the latest release
-- [Releases](https://github.com/isuretpolos/AetherOnePi/releases)
+- [Releases](https://github.com/isuretpolos/AetherOnePi/releases) or watch the video ["AetherOnePi - How to download the last version"](https://www.youtube.com/watch?v=rUDjjWe6PtA&feature=youtu.be)
 - [Beta Builds](https://github.com/isuretpolos/AetherOnePi/actions) ... click on a build, the "artifact" can be donwloaded from the upper right corner if the build was a success
 
 ## start.sh
